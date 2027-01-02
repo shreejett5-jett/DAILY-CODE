@@ -59,7 +59,7 @@ void display()
     for (i = front; i <= rear; i++)
     {
         printf("%d\n", q[i]);
-    }
+    } 
 }
 
 int main()
